@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Mohit Goswami!<br><br> Software Developer | Problem Solver<br><br>- Interested in Software Development, Backend Engineering & AI/ML.<br>-  Skilled in C++, Python, React.js, FastAPI, Node.js & PostgreSQL.<br>-  Passionate about Data Structures & Algorithms.<br>-  Building real-world projects and exploring new technologies.<br><br>Always Learning. Always Building. 
+👋 Hi, I'm Mohit Goswami!<br><br> Software Developer | Problem Solver<br><br>- Software Development, Backend Engineering & AI/ML.<br>-  Skilled in C++, Python, React.js, FastAPI, Node.js & PostgreSQL.<br>-  Passionate about Data Structures & Algorithms.<br>-  Building real-world projects and exploring new technologies.<br><br> 
 
 
 ## 🌐 Socials:
